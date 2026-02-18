@@ -1,0 +1,154 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* Page Background */
+body{
+    min-height:100vh;
+    position:relative;
+}
+
+/* Background Image */
+.bg{
+    position:fixed;
+    top:0;
+    left:0;
+
+    width:100%;
+    height:100%;
+
+    background-image: url("https://images.unsplash.com/photo-1519681393784-d120267933ba");
+    background-size:cover;
+    background-position:center;
+
+    filter: blur(1px);
+    z-index:-1;
+}
+
+/* Main Card */
+.todo-card{
+    background:#2f4154;
+
+    width:90%;
+    max-width:420px;
+
+    margin:120px auto;
+
+    padding:25px;
+
+    border-radius:18px;
+
+    box-shadow:0 0 25px rgba(0,0,0,0.3);
+
+    text-align:center;
+}
+
+/* Title */
+.todo-card h1{
+    color:white;
+    margin-bottom:25px;
+}
+
+/* Input Area */
+.input-area{
+    display:flex;
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+.input-area input{
+    flex:1;
+
+    padding:12px;
+
+    border:none;
+
+    border-radius:8px;
+
+    font-size:14px;
+}
+
+.input-area input:focus{
+    outline:none;
+}
+
+/* Add Button */
+.input-area button{
+    background:#20c997;
+
+    color:white;
+
+    border:none;
+
+    padding:12px 18px;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-weight:600;
+}
+
+.input-area button:hover{
+    background:#18b488;
+}
+
+/* Task List */
+ul{
+    list-style:none;
+}
+
+/* Each Task */
+ul li{
+    background:white;
+
+    padding:12px 14px;
+
+    border-radius:8px;
+
+    margin-bottom:10px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+
+    font-size:14px;
+}
+
+/* Delete Button */
+ul li button{
+    background:#ff4d4d;
+
+    color:white;
+
+    border:none;
+
+    padding:5px 8px;
+
+    border-radius:5px;
+
+    cursor:pointer;
+
+    font-size:12px;
+}
+
+/* Mobile Responsive */
+@media(max-width:480px){
+
+    .todo-card{
+        margin:80px 15px;
+        padding:20px;
+    }
+
+    .input-area{
+        flex-direction:column;
+    }
+
+    .input-area button{
+        width:100%;
+    }
+}
